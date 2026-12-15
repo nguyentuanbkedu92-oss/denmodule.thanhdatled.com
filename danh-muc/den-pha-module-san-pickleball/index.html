@@ -15,81 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://denmodule.thanhdatled.com/"},{"@type":"ListItem","position":2,"name":"Đèn Pha Module Sân Pickleball","item":"https://denmodule.thanhdatled.com/danh-muc/den-pha-module-san-pickleball/"}]}
 </script>
-<style>
-  :root { --brand-red:#d32f2f; --brand-blue:#0068ff; --text-dark:#222; --border:#e2e8f0; --radius:12px; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { overflow-x:hidden; max-width:100%; }
-  img { max-width:100%; }
-  body { font-family:'Segoe UI',Arial,sans-serif; color:var(--text-dark); background:#f4f6f9; line-height:1.6; padding-bottom:70px; }
-  a { text-decoration:none; color:var(--brand-blue); }
-  h1,h2,h3 { line-height:1.35; }
-
-  .site-header { position:sticky; top:0; z-index:1000; background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-  .site-header .logo { display:flex; align-items:center; gap:10px; flex-shrink:1; min-width:0; overflow:hidden; }
-  .site-header .logo img { height:44px; width:auto; object-fit:contain; flex-shrink:0; }
-  .site-header .logo .brand-name { font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .site-header nav.desktop-nav { display:flex; gap:6px; font-weight:600; font-size:14.5px; align-items:center; flex-wrap:nowrap; white-space:nowrap; }
-  .site-header nav a { padding:8px 12px; border-radius:6px; color:#222; }
-  .site-header nav a:hover { background:#f4f6f9; }
-  .site-header .contact { display:flex; gap:12px; align-items:center; flex-shrink:0; }
-  .site-header .contact a { padding:8px 16px; border-radius:8px; font-weight:700; font-size:14px; display:flex; align-items:center; gap:6px; color:#fff; white-space:nowrap; }
-  .site-header .contact .hotline { background:var(--brand-red); }
-  .site-header .contact .zalo { background:var(--brand-blue); }
-
-  /* DROPDOWN "DANH MỤC SẢN PHẨM" TRÊN DESKTOP */
-  .nav-dropdown { position:relative; }
-  .nav-dropdown-trigger { cursor:pointer; padding:8px 12px; border-radius:6px; color:#222; font-weight:600; font-size:14.5px; display:inline-flex; align-items:center; gap:4px; }
-  .nav-dropdown-trigger:hover { background:#f4f6f9; }
-  .nav-dropdown-panel { display:none; flex-direction:column; position:absolute; top:100%; left:0; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:8px; min-width:230px; max-height:70vh; overflow-y:auto; z-index:1001; }
-  .nav-dropdown-panel a { padding:9px 12px; border-radius:6px; font-size:14px; font-weight:600; color:#222; white-space:normal; }
-  .nav-dropdown-panel a:hover { background:#f4f6f9; }
-  .nav-dropdown:hover .nav-dropdown-panel,
-  .nav-dropdown:focus-within .nav-dropdown-panel { display:flex; }
-
-  /* CHATBOT NỔI GÓC PHẢI */
-  .floating-chatbot-btn { position:fixed; bottom:24px; right:24px; z-index:9998; background:linear-gradient(135deg,#0b1f3a,#1a5fa8); color:#fff; display:flex; align-items:center; gap:10px; padding:10px 18px 10px 10px; border-radius:50px; box-shadow:0 4px 20px rgba(0,0,0,0.25); text-decoration:none; font-weight:600; font-size:14px; border:1px solid rgba(255,204,0,0.4); }
-  .floating-chatbot-icon { width:36px; height:36px; background:#ffcc00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; color:#0b1f3a; }
-
-  /* THANH DI ĐỘNG DƯỚI CÙNG */
-  .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); z-index:9999; padding:8px 10px; justify-content:space-around; align-items:center; box-shadow:0 -4px 12px rgba(0,0,0,0.1); }
-  .mobile-cta-bar a { flex:1; min-width:0; text-align:center; padding:10px 4px; border-radius:8px; font-weight:700; font-size:13.5px; color:#fff; margin:0 3px; display:flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .mobile-cta-bar .m-zalo { background:#0068ff; }
-  .mobile-cta-bar .m-call { background:#d32f2f; }
-  .mobile-cta-bar .m-chat { background:#0b1f3a; color:#ffcc00; border:1px solid rgba(255,204,0,0.4); }
-
-  .menu-toggle { display:none; background:none; border:none; font-size:24px; line-height:1; cursor:pointer; color:#222; padding:4px 8px; }
-  .mobile-nav { display:none; flex-direction:column; background:#fff; border-bottom:1px solid var(--border); position:sticky; top:70px; z-index:999; }
-  .mobile-nav.open { display:flex; }
-  .mobile-nav a { padding:14px 20px; border-bottom:1px solid #f0f0f0; color:#222; font-weight:600; font-size:15px; }
-
-  @media (max-width:768px) {
-    .site-header nav.desktop-nav { display:none; }
-    .site-header .contact { display:none !important; }
-    .floating-chatbot-btn { display:none !important; }
-    .mobile-cta-bar { display:flex !important; }
-    .menu-toggle { display:block; }
-    .container { padding:16px 14px !important; }
-
-    /* FIX: footer không ép cột tối thiểu 250px làm tràn ngang trên điện thoại nhỏ */
-    .site-footer > div { grid-template-columns: 1fr !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-nav { display:none !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-cta-bar { display:none !important; }
-    .floating-chatbot-btn { display:flex !important; }
-  }
-
-  .breadcrumb { max-width:1200px; margin:16px auto 0; padding:0 20px; font-size:13.5px; color:#666; }
-  .breadcrumb a { color:#666; }
-  .container { max-width:1200px; margin:0 auto; padding:24px 20px; }
-
-  /* ICON MẠNG XÃ HỘI Ở FOOTER */
-  .footer-social { display:flex; gap:10px; margin-top:14px; }
-  .footer-social a { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
-  .footer-social a:hover { background:rgba(255,255,255,0.18); }
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://img.thanhdatshop.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=v2-2026-12-15-v3">
 </head>
 <body>
 
@@ -124,504 +50,507 @@
   </nav>
 <div class="breadcrumb"><a href="https://denmodule.thanhdatled.com/">Trang chủ</a> &raquo; Đèn Pha Module Sân Pickleball</div>
 <div class="container">
-  <h1 style="margin-bottom:20px; font-size:22px;">Đèn Pha Module Sân Pickleball</h1>
-  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;">
+  <h1 style="margin-bottom:10px; font-size:26px;">Đèn Pha Module Sân Pickleball</h1>
+  <p style="color:#475569;max-width:820px">Giải pháp chiếu sáng chuyên biệt cho sân pickleball trong nhà và ngoài trời.</p>
+  <div class="category-tools"><input id="categorySearch" type="search" placeholder="Tìm theo tên, công suất, SKU..." aria-label="Tìm sản phẩm trong danh mục"></div>
+  <p style="color:#64748b;margin-bottom:14px">62 sản phẩm</p><div id="categoryGrid" class="card-grid" data-card-grid="24" data-search="categorySearch">
   <a class="product-card" href="/san-pham/den-pha-led-module-50w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH50/anh-that-truoc-01.jpg" alt="Đèn pha led module 50w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 50w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH50/anh-that-truoc-01.jpg" alt="Đèn pha led module 50w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDL-PIC-50</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 50w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">810.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-100w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH100/anh-that-truoc-01.jpg" alt="Đèn pha led module 100w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 100w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH100/anh-that-truoc-01.jpg" alt="Đèn pha led module 100w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDL-PIC-100</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 100w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.020.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-150w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN100/anh-that-truoc-01.jpg" alt="Đèn pha led module 150w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 150w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN100/anh-that-truoc-01.jpg" alt="Đèn pha led module 150w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-PIC-150</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 150w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.230.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH150/anh-that-truoc-01.jpg" alt="Đèn pha led module 200w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 200w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH150/anh-that-truoc-01.jpg" alt="Đèn pha led module 200w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-PIC-200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 200w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.440.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-250w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH200/anh-that-truoc-01.jpg" alt="Đèn pha led module 250w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 250w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH200/anh-that-truoc-01.jpg" alt="Đèn pha led module 250w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDL-PIC-250</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 250w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.650.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-300w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN200/anh-that-truoc-01.jpg" alt="Đèn pha led module 300w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 300w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN200/anh-that-truoc-01.jpg" alt="Đèn pha led module 300w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>300W</span><span>TDL-PIC-300</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 300w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.860.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-400w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH300/anh-that-truoc-01.jpg" alt="Đèn pha led module 400w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 400w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH300/anh-that-truoc-01.jpg" alt="Đèn pha led module 400w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>400W</span><span>TDL-PIC-400</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 400w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.280.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-500w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN300/anh-that-truoc-1.jpg" alt="Đèn pha led module 500w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 500w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN300/anh-that-truoc-1.jpg" alt="Đèn pha led module 500w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>500W</span><span>TDL-PIC-500</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 500w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.700.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-600w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH400/anh-that-truoc-01.jpg" alt="Đèn pha led module 600w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 600w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH400/anh-that-truoc-01.jpg" alt="Đèn pha led module 600w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>600W</span><span>TDL-PIC-600</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 600w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.120.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-800w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH500/anh-that-truoc-01.jpg" alt="Đèn pha led module 800w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 800w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH500/anh-that-truoc-01.jpg" alt="Đèn pha led module 800w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>800W</span><span>TDL-PIC-800</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 800w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.960.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-1000w-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH600/anh-that-truoc-01.jpg" alt="Đèn pha led module 1000w sân pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 1000w sân pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH600/anh-that-truoc-01.jpg" alt="Đèn pha led module 1000w sân pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>1000W</span><span>TDL-PIC-1000</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 1000w sân pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.800.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-module-chong-choi-chuyen-dung-cho-san-the-thao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn LED sân Pickleball 200W Module chống chói chuyên dụng cho sân thể thao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module chống chói chuyên dụng cho sân thể thao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn LED sân Pickleball 200W Module chống chói chuyên dụng cho sân thể thao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module chống chói chuyên dụng cho sân thể thao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chong-choi-san-pickleball-anh-sang-dong-deu/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn pha LED Module 200W chống chói sân Pickleball ánh sáng đồng đều" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói sân Pickleball ánh sáng đồng đều</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn pha LED Module 200W chống chói sân Pickleball ánh sáng đồng đều - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói sân Pickleball ánh sáng đồng đều</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-chong-loa-han-che-choi-mat-khi-thi-dau/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chống lóa hạn chế chói mắt khi thi đấu" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chống lóa hạn chế chói mắt khi thi đấu</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chống lóa hạn chế chói mắt khi thi đấu - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chống lóa hạn chế chói mắt khi thi đấu</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-chong-choi-su-dung-chip-led-cao-cap/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Pickleball 200W Module chống chói sử dụng chip LED cao cấp" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chống chói sử dụng chip LED cao cấp</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Pickleball 200W Module chống chói sử dụng chip LED cao cấp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chống chói sử dụng chip LED cao cấp</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-module-200w-chieu-sang-san-pickleball-ngoai-troi-ip66/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn pha Module 200W chiếu sáng sân Pickleball ngoài trời IP66" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chiếu sáng sân Pickleball ngoài trời IP66</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn pha Module 200W chiếu sáng sân Pickleball ngoài trời IP66 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chiếu sáng sân Pickleball ngoài trời IP66</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-chong-choi-su-dung-driver-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn LED sân Pickleball 200W chống chói sử dụng Driver Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W chống chói sử dụng Driver Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn LED sân Pickleball 200W chống chói sử dụng Driver Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W chống chói sử dụng Driver Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-driver-mean-well-chieu-sang-the-thao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module Driver Mean Well chiếu sáng thể thao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module Driver Mean Well chiếu sáng thể thao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module Driver Mean Well chiếu sáng thể thao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module Driver Mean Well chiếu sáng thể thao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-pickleball-200w-module-su-dung-nguon-done-chong-choi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn pha LED Pickleball 200W Module sử dụng nguồn DONE chống chói" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Pickleball 200W Module sử dụng nguồn DONE chống chói</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn pha LED Pickleball 200W Module sử dụng nguồn DONE chống chói - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Pickleball 200W Module sử dụng nguồn DONE chống chói</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-module-200w-san-pickleball-chip-bridgelux-anh-sang-manh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn LED Module 200W sân Pickleball chip Bridgelux ánh sáng mạnh" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W sân Pickleball chip Bridgelux ánh sáng mạnh</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn LED Module 200W sân Pickleball chip Bridgelux ánh sáng mạnh - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W sân Pickleball chip Bridgelux ánh sáng mạnh</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-chip-philips-chong-choi-hieu-qua/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chip Philips chống chói hiệu quả" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chip Philips chống chói hiệu quả</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chip Philips chống chói hiệu quả - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chip Philips chống chói hiệu quả</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-chip-cree-chieu-sang-san-ngoai-troi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn LED Pickleball 200W Module chip Cree chiếu sáng sân ngoài trời" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chip Cree chiếu sáng sân ngoài trời</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn LED Pickleball 200W Module chip Cree chiếu sáng sân ngoài trời - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chip Cree chiếu sáng sân ngoài trời</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-san-pickleball-200w-module-chong-choi-anh-sang-trang-6000k/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn pha sân Pickleball 200W Module chống chói ánh sáng trắng 6000K" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân Pickleball 200W Module chống chói ánh sáng trắng 6000K</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn pha sân Pickleball 200W Module chống chói ánh sáng trắng 6000K - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân Pickleball 200W Module chống chói ánh sáng trắng 6000K</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-module-anh-sang-trung-tinh-4000k/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED sân Pickleball 200W Module ánh sáng trung tính 4000K" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module ánh sáng trung tính 4000K</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED sân Pickleball 200W Module ánh sáng trung tính 4000K - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module ánh sáng trung tính 4000K</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-anh-sang-vang-3000k-chong-choi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module ánh sáng vàng 3000K chống chói" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module ánh sáng vàng 3000K chống chói</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module ánh sáng vàng 3000K chống chói - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module ánh sáng vàng 3000K chống chói</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chong-choi-cho-san-pickleball-thi-dau-ban-dem/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn pha LED Module 200W chống chói cho sân Pickleball thi đấu ban đêm" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói cho sân Pickleball thi đấu ban đêm</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn pha LED Module 200W chống chói cho sân Pickleball thi đấu ban đêm - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói cho sân Pickleball thi đấu ban đêm</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-toi-uu-do-dong-deu-anh-sang-san/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn LED Pickleball 200W Module tối ưu độ đồng đều ánh sáng sân" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tối ưu độ đồng đều ánh sáng sân</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn LED Pickleball 200W Module tối ưu độ đồng đều ánh sáng sân - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tối ưu độ đồng đều ánh sáng sân</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-chong-choi-giam-diem-sang-gat-khi-danh-bong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn sân Pickleball 200W chống chói giảm điểm sáng gắt khi đánh bóng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W chống chói giảm điểm sáng gắt khi đánh bóng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn sân Pickleball 200W chống chói giảm điểm sáng gắt khi đánh bóng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W chống chói giảm điểm sáng gắt khi đánh bóng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-module-200w-chieu-sang-san-pickleball-han-che-bong-do/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn pha Module 200W chiếu sáng sân Pickleball hạn chế bóng đổ" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chiếu sáng sân Pickleball hạn chế bóng đổ</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn pha Module 200W chiếu sáng sân Pickleball hạn chế bóng đổ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chiếu sáng sân Pickleball hạn chế bóng đổ</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-the-thao-200w-module-chong-choi-cho-san-pickleball-ngoai-troi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED thể thao 200W Module chống chói cho sân Pickleball ngoài trời" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED thể thao 200W Module chống chói cho sân Pickleball ngoài trời</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED thể thao 200W Module chống chói cho sân Pickleball ngoài trời - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED thể thao 200W Module chống chói cho sân Pickleball ngoài trời</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-chuyen-dung-cho-san-tap-luyen/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chuyên dụng cho sân tập luyện" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chuyên dụng cho sân tập luyện</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chuyên dụng cho sân tập luyện - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chuyên dụng cho sân tập luyện</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-200w-chong-choi-cho-san-pickleball-kinh-doanh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn pha LED 200W chống chói cho sân Pickleball kinh doanh" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED 200W chống chói cho sân Pickleball kinh doanh</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn pha LED 200W chống chói cho sân Pickleball kinh doanh - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED 200W chống chói cho sân Pickleball kinh doanh</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-module-200w-chieu-sang-san-pickleball-khu-dan-cu/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED Module 200W chiếu sáng sân Pickleball khu dân cư" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W chiếu sáng sân Pickleball khu dân cư</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED Module 200W chiếu sáng sân Pickleball khu dân cư - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W chiếu sáng sân Pickleball khu dân cư</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-danh-cho-san-the-thao-dich-vu/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module dành cho sân thể thao dịch vụ" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module dành cho sân thể thao dịch vụ</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn sân Pickleball 200W Module dành cho sân thể thao dịch vụ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module dành cho sân thể thao dịch vụ</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-pickleball-200w-module-chong-choi-cho-san-don-va-san-doi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn pha Pickleball 200W Module chống chói cho sân đơn và sân đôi" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Pickleball 200W Module chống chói cho sân đơn và sân đôi</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn pha Pickleball 200W Module chống chói cho sân đơn và sân đôi - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Pickleball 200W Module chống chói cho sân đơn và sân đôi</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-module-thiet-ke-chieu-sang-cot-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn LED sân Pickleball 200W Module thiết kế chiếu sáng cột cao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module thiết kế chiếu sáng cột cao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn LED sân Pickleball 200W Module thiết kế chiếu sáng cột cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module thiết kế chiếu sáng cột cao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chong-choi-lap-dat-tren-cot-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói lắp đặt trên cột sân Pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói lắp đặt trên cột sân Pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói lắp đặt trên cột sân Pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói lắp đặt trên cột sân Pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-chieu-xa-cho-khu-vuc-ngoai-troi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module chiếu xa cho khu vực ngoài trời" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chiếu xa cho khu vực ngoài trời</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module chiếu xa cho khu vực ngoài trời - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chiếu xa cho khu vực ngoài trời</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-phan-bo-anh-sang-deu-toan-san/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED Pickleball 200W Module phân bổ ánh sáng đều toàn sân" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module phân bổ ánh sáng đều toàn sân</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED Pickleball 200W Module phân bổ ánh sáng đều toàn sân - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module phân bổ ánh sáng đều toàn sân</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-san-the-thao-200w-module-chong-choi-cho-san-pickleball/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn pha sân thể thao 200W Module chống chói cho sân Pickleball" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân thể thao 200W Module chống chói cho sân Pickleball</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn pha sân thể thao 200W Module chống chói cho sân Pickleball - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân thể thao 200W Module chống chói cho sân Pickleball</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-module-giai-phap-nang-cap-he-thong-chieu-sang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn LED sân Pickleball 200W Module giải pháp nâng cấp hệ thống chiếu sáng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module giải pháp nâng cấp hệ thống chiếu sáng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn LED sân Pickleball 200W Module giải pháp nâng cấp hệ thống chiếu sáng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module giải pháp nâng cấp hệ thống chiếu sáng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-module-200w-chong-choi-su-dung-thau-kinh-quang-hoc/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn pha Module 200W chống chói sử dụng thấu kính quang học" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chống chói sử dụng thấu kính quang học</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn pha Module 200W chống chói sử dụng thấu kính quang học - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chống chói sử dụng thấu kính quang học</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-toi-uu-goc-chieu-san-the-thao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn LED Pickleball 200W Module tối ưu góc chiếu sân thể thao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tối ưu góc chiếu sân thể thao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn LED Pickleball 200W Module tối ưu góc chiếu sân thể thao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tối ưu góc chiếu sân thể thao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-thau-kinh-han-che-anh-sang-truc-tiep/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn sân Pickleball 200W Module thấu kính hạn chế ánh sáng trực tiếp" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module thấu kính hạn chế ánh sáng trực tiếp</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn sân Pickleball 200W Module thấu kính hạn chế ánh sáng trực tiếp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module thấu kính hạn chế ánh sáng trực tiếp</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-200w-module-chong-choi-voi-choa-phan-quang-chuyen-dung/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn pha LED 200W Module chống chói với chóa phản quang chuyên dụng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED 200W Module chống chói với chóa phản quang chuyên dụng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn pha LED 200W Module chống chói với chóa phản quang chuyên dụng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED 200W Module chống chói với chóa phản quang chuyên dụng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-thiet-ke-quang-hoc-giam-choi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Pickleball 200W Module thiết kế quang học giảm chói" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module thiết kế quang học giảm chói</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Pickleball 200W Module thiết kế quang học giảm chói - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module thiết kế quang học giảm chói</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-ket-hop-chip-led-va-driver-chat-luong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn sân Pickleball 200W Module kết hợp chip LED và Driver chất lượng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module kết hợp chip LED và Driver chất lượng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn sân Pickleball 200W Module kết hợp chip LED và Driver chất lượng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module kết hợp chip LED và Driver chất lượng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chong-choi-su-dung-driver-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói sử dụng Driver Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói sử dụng Driver Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói sử dụng Driver Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói sử dụng Driver Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-nguon-philips-xitanium/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module nguồn Philips Xitanium" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module nguồn Philips Xitanium</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn sân Pickleball 200W Module nguồn Philips Xitanium - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module nguồn Philips Xitanium</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-su-dung-driver-osram/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED Pickleball 200W Module sử dụng Driver Osram" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module sử dụng Driver Osram</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn LED Pickleball 200W Module sử dụng Driver Osram - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module sử dụng Driver Osram</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-module-200w-chong-choi-tuong-thich-driver-led-chat-luong-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn pha Module 200W chống chói tương thích Driver LED chất lượng cao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chống chói tương thích Driver LED chất lượng cao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn pha Module 200W chống chói tương thích Driver LED chất lượng cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W chống chói tương thích Driver LED chất lượng cao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-nguon-led-on-dinh-cho-san-the-thao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn sân Pickleball 200W Module nguồn LED ổn định cho sân thể thao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module nguồn LED ổn định cho sân thể thao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn sân Pickleball 200W Module nguồn LED ổn định cho sân thể thao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module nguồn LED ổn định cho sân thể thao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-chip-led-hieu-suat-phat-quang-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED Pickleball 200W Module chip LED hiệu suất phát quang cao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chip LED hiệu suất phát quang cao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn LED Pickleball 200W Module chip LED hiệu suất phát quang cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module chip LED hiệu suất phát quang cao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-san-pickleball-200w-module-hieu-suat-chieu-sang-tiet-kiem-dien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn pha sân Pickleball 200W Module hiệu suất chiếu sáng tiết kiệm điện" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân Pickleball 200W Module hiệu suất chiếu sáng tiết kiệm điện</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn pha sân Pickleball 200W Module hiệu suất chiếu sáng tiết kiệm điện - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha sân Pickleball 200W Module hiệu suất chiếu sáng tiết kiệm điện</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-module-200w-chong-choi-cho-san-pickleball-van-hanh-moi-toi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Module 200W chống chói cho sân Pickleball vận hành mỗi tối" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W chống chói cho sân Pickleball vận hành mỗi tối</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Module 200W chống chói cho sân Pickleball vận hành mỗi tối - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W chống chói cho sân Pickleball vận hành mỗi tối</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-tan-nhiet-nhom-ho-tro-lam-mat-led/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn sân Pickleball 200W Module tản nhiệt nhôm hỗ trợ làm mát LED" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module tản nhiệt nhôm hỗ trợ làm mát LED</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn sân Pickleball 200W Module tản nhiệt nhôm hỗ trợ làm mát LED - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module tản nhiệt nhôm hỗ trợ làm mát LED</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-pickleball-200w-module-vo-hop-kim-nhom-chac-chan/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Pickleball 200W Module vỏ hợp kim nhôm chắc chắn" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Pickleball 200W Module vỏ hợp kim nhôm chắc chắn</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha LED Pickleball 200W Module vỏ hợp kim nhôm chắc chắn - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Pickleball 200W Module vỏ hợp kim nhôm chắc chắn</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-san-pickleball-200w-module-chong-nuoc-chong-bui-ip66/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn LED sân Pickleball 200W Module chống nước chống bụi IP66" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module chống nước chống bụi IP66</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn LED sân Pickleball 200W Module chống nước chống bụi IP66 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED sân Pickleball 200W Module chống nước chống bụi IP66</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-module-200w-pickleball-ngoai-troi-chong-chiu-thoi-tiet/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn pha Module 200W Pickleball ngoài trời chống chịu thời tiết" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W Pickleball ngoài trời chống chịu thời tiết</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn pha Module 200W Pickleball ngoài trời chống chịu thời tiết - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha Module 200W Pickleball ngoài trời chống chịu thời tiết</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-san-pickleball-200w-module-chong-choi-bao-ve-linh-kien-led/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chống chói bảo vệ linh kiện LED" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chống chói bảo vệ linh kiện LED</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn sân Pickleball 200W Module chống chói bảo vệ linh kiện LED - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn sân Pickleball 200W Module chống chói bảo vệ linh kiện LED</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-pickleball-200w-module-tuoi-tho-cao-cho-san-the-thao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn LED Pickleball 200W Module tuổi thọ cao cho sân thể thao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tuổi thọ cao cho sân thể thao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn LED Pickleball 200W Module tuổi thọ cao cho sân thể thao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Pickleball 200W Module tuổi thọ cao cho sân thể thao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chong-choi-de/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói dễ" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói dễ</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn pha LED Module 200W chống chói dễ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha LED Module 200W chống chói dễ</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
-  </a></div>
+  </a></div><button class="load-more" data-load-more="categoryGrid" type="button">Xem thêm sản phẩm</button>
+  
 </div>
 
   <footer class="site-footer" style="background:#0f172a; color:#cbd5e1; padding:40px 20px 30px; font-size:14px; margin-top:40px;">
@@ -644,6 +573,7 @@
         <p style="margin-bottom:6px;">Tư vấn kỹ thuật 24/7</p>
       </div>
     </div>
+    <script src="/assets/site.js?v=v2-2026-12-15-v3" defer></script>
     <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; text-align:center;">
       <p>© 2026 Thanh Dat LED. All rights reserved.</p>
     </div>

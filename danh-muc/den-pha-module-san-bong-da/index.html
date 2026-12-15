@@ -15,81 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://denmodule.thanhdatled.com/"},{"@type":"ListItem","position":2,"name":"Đèn Pha Module Sân Bóng Đá","item":"https://denmodule.thanhdatled.com/danh-muc/den-pha-module-san-bong-da/"}]}
 </script>
-<style>
-  :root { --brand-red:#d32f2f; --brand-blue:#0068ff; --text-dark:#222; --border:#e2e8f0; --radius:12px; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { overflow-x:hidden; max-width:100%; }
-  img { max-width:100%; }
-  body { font-family:'Segoe UI',Arial,sans-serif; color:var(--text-dark); background:#f4f6f9; line-height:1.6; padding-bottom:70px; }
-  a { text-decoration:none; color:var(--brand-blue); }
-  h1,h2,h3 { line-height:1.35; }
-
-  .site-header { position:sticky; top:0; z-index:1000; background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-  .site-header .logo { display:flex; align-items:center; gap:10px; flex-shrink:1; min-width:0; overflow:hidden; }
-  .site-header .logo img { height:44px; width:auto; object-fit:contain; flex-shrink:0; }
-  .site-header .logo .brand-name { font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .site-header nav.desktop-nav { display:flex; gap:6px; font-weight:600; font-size:14.5px; align-items:center; flex-wrap:nowrap; white-space:nowrap; }
-  .site-header nav a { padding:8px 12px; border-radius:6px; color:#222; }
-  .site-header nav a:hover { background:#f4f6f9; }
-  .site-header .contact { display:flex; gap:12px; align-items:center; flex-shrink:0; }
-  .site-header .contact a { padding:8px 16px; border-radius:8px; font-weight:700; font-size:14px; display:flex; align-items:center; gap:6px; color:#fff; white-space:nowrap; }
-  .site-header .contact .hotline { background:var(--brand-red); }
-  .site-header .contact .zalo { background:var(--brand-blue); }
-
-  /* DROPDOWN "DANH MỤC SẢN PHẨM" TRÊN DESKTOP */
-  .nav-dropdown { position:relative; }
-  .nav-dropdown-trigger { cursor:pointer; padding:8px 12px; border-radius:6px; color:#222; font-weight:600; font-size:14.5px; display:inline-flex; align-items:center; gap:4px; }
-  .nav-dropdown-trigger:hover { background:#f4f6f9; }
-  .nav-dropdown-panel { display:none; flex-direction:column; position:absolute; top:100%; left:0; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:8px; min-width:230px; max-height:70vh; overflow-y:auto; z-index:1001; }
-  .nav-dropdown-panel a { padding:9px 12px; border-radius:6px; font-size:14px; font-weight:600; color:#222; white-space:normal; }
-  .nav-dropdown-panel a:hover { background:#f4f6f9; }
-  .nav-dropdown:hover .nav-dropdown-panel,
-  .nav-dropdown:focus-within .nav-dropdown-panel { display:flex; }
-
-  /* CHATBOT NỔI GÓC PHẢI */
-  .floating-chatbot-btn { position:fixed; bottom:24px; right:24px; z-index:9998; background:linear-gradient(135deg,#0b1f3a,#1a5fa8); color:#fff; display:flex; align-items:center; gap:10px; padding:10px 18px 10px 10px; border-radius:50px; box-shadow:0 4px 20px rgba(0,0,0,0.25); text-decoration:none; font-weight:600; font-size:14px; border:1px solid rgba(255,204,0,0.4); }
-  .floating-chatbot-icon { width:36px; height:36px; background:#ffcc00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; color:#0b1f3a; }
-
-  /* THANH DI ĐỘNG DƯỚI CÙNG */
-  .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); z-index:9999; padding:8px 10px; justify-content:space-around; align-items:center; box-shadow:0 -4px 12px rgba(0,0,0,0.1); }
-  .mobile-cta-bar a { flex:1; min-width:0; text-align:center; padding:10px 4px; border-radius:8px; font-weight:700; font-size:13.5px; color:#fff; margin:0 3px; display:flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .mobile-cta-bar .m-zalo { background:#0068ff; }
-  .mobile-cta-bar .m-call { background:#d32f2f; }
-  .mobile-cta-bar .m-chat { background:#0b1f3a; color:#ffcc00; border:1px solid rgba(255,204,0,0.4); }
-
-  .menu-toggle { display:none; background:none; border:none; font-size:24px; line-height:1; cursor:pointer; color:#222; padding:4px 8px; }
-  .mobile-nav { display:none; flex-direction:column; background:#fff; border-bottom:1px solid var(--border); position:sticky; top:70px; z-index:999; }
-  .mobile-nav.open { display:flex; }
-  .mobile-nav a { padding:14px 20px; border-bottom:1px solid #f0f0f0; color:#222; font-weight:600; font-size:15px; }
-
-  @media (max-width:768px) {
-    .site-header nav.desktop-nav { display:none; }
-    .site-header .contact { display:none !important; }
-    .floating-chatbot-btn { display:none !important; }
-    .mobile-cta-bar { display:flex !important; }
-    .menu-toggle { display:block; }
-    .container { padding:16px 14px !important; }
-
-    /* FIX: footer không ép cột tối thiểu 250px làm tràn ngang trên điện thoại nhỏ */
-    .site-footer > div { grid-template-columns: 1fr !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-nav { display:none !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-cta-bar { display:none !important; }
-    .floating-chatbot-btn { display:flex !important; }
-  }
-
-  .breadcrumb { max-width:1200px; margin:16px auto 0; padding:0 20px; font-size:13.5px; color:#666; }
-  .breadcrumb a { color:#666; }
-  .container { max-width:1200px; margin:0 auto; padding:24px 20px; }
-
-  /* ICON MẠNG XÃ HỘI Ở FOOTER */
-  .footer-social { display:flex; gap:10px; margin-top:14px; }
-  .footer-social a { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
-  .footer-social a:hover { background:rgba(255,255,255,0.18); }
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://img.thanhdatshop.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=v2-2026-12-15-v3">
 </head>
 <body>
 
@@ -124,504 +50,507 @@
   </nav>
 <div class="breadcrumb"><a href="https://denmodule.thanhdatled.com/">Trang chủ</a> &raquo; Đèn Pha Module Sân Bóng Đá</div>
 <div class="container">
-  <h1 style="margin-bottom:20px; font-size:22px;">Đèn Pha Module Sân Bóng Đá</h1>
-  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;">
+  <h1 style="margin-bottom:10px; font-size:26px;">Đèn Pha Module Sân Bóng Đá</h1>
+  <p style="color:#475569;max-width:820px">Giải pháp chiếu sáng sân bóng tiêu chuẩn thi đấu.</p>
+  <div class="category-tools"><input id="categorySearch" type="search" placeholder="Tìm theo tên, công suất, SKU..." aria-label="Tìm sản phẩm trong danh mục"></div>
+  <p style="color:#64748b;margin-bottom:14px">62 sản phẩm</p><div id="categoryGrid" class="card-grid" data-card-grid="24" data-search="categorySearch">
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-50w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH50/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 50w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 50w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH50/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 50w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDLF-MKH50</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 50w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.380.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-100w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH100/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 100w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 100w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH100/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 100w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDLF-MKH100</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 100w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.495.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-150w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN100/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 150w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 150w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN100/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 150w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDLF-MKH150</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 150w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.015.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-200w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH150/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 200w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 200w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH150/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 200w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 200w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-250w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH200/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 250w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 250w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH200/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 250w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDLF-MKH250</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 250w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.185.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-300w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN200/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 300w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 300w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN200/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 300w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>300W</span><span>TDLF-MKH300</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 300w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.835.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-300w-ngang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH250/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 300w ngang" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 300w ngang</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH250/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 300w ngang - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>300W</span><span>TDLF-MKH300N</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 300w ngang</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.887.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-400w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH300/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 400w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 400w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH300/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 400w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>400W</span><span>TDLF-MKH400</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 400w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">5.525.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-500w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN300/anh-that-truoc-1.jpg" alt="Đèn pha led module sân bóng 500w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 500w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKHN300/anh-that-truoc-1.jpg" alt="Đèn pha led module sân bóng 500w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>500W</span><span>TDLF-MKH500</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 500w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">6.305.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-600w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH400/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 600w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 600w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH400/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 600w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>600W</span><span>TDLF-MKH600</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 600w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">8.125.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-800w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH500/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 800w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 800w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH500/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 800w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>800W</span><span>TDLF-MKH800</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 800w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">9.815.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-san-bong-1000w/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH600/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 1000w" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 1000w</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-led-khung-hop-smd/TDLF-MKH600/anh-that-truoc-01.jpg" alt="Đèn pha led module sân bóng 1000w - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>1000W</span><span>TDLF-MKH1000</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module sân bóng 1000w</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">12.610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-philips-nguon-done-chinh-hang/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chính Hãng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chính Hãng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chính Hãng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chính Hãng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chieu-sang-san-bong-da-chip-bridgelux-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-mini-chip-cree-nguon-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Mini Chip Cree Nguồn Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Mini Chip Cree Nguồn Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Mini Chip Cree Nguồn Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Mini Chip Cree Nguồn Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-led-module-200w-chieu-sang-san-bong-da-ngoai-troi-chip-philips-driver-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Ngoài Trời Chip Philips Driver DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Ngoài Trời Chip Philips Driver DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Ngoài Trời Chip Philips Driver DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Ngoài Trời Chip Philips Driver DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chong-choi-chip-bridgelux-nguon-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Chip Bridgelux Nguồn Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Chip Bridgelux Nguồn Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Chip Bridgelux Nguồn Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Chip Bridgelux Nguồn Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-ip66-chip-cree-driver-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá IP66 Chip Cree Driver Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá IP66 Chip Cree Driver Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá IP66 Chip Cree Driver Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá IP66 Chip Cree Driver Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-anh-sang-trang-6000k-chip-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trắng 6000K Chip Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trắng 6000K Chip Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trắng 6000K Chip Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trắng 6000K Chip Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-anh-sang-trung-tinh-4000k-chip-bridgelux/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trung Tính 4000K Chip Bridgelux" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trung Tính 4000K Chip Bridgelux</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trung Tính 4000K Chip Bridgelux - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ánh Sáng Trung Tính 4000K Chip Bridgelux</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-philips-3030-nguon-done-tiet-kiem-dien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips 3030 Nguồn DONE Tiết Kiệm Điện" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips 3030 Nguồn DONE Tiết Kiệm Điện</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips 3030 Nguồn DONE Tiết Kiệm Điện - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips 3030 Nguồn DONE Tiết Kiệm Điện</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-led-smd-bridgelux-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip LED SMD Bridgelux Driver Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip LED SMD Bridgelux Driver Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip LED SMD Bridgelux Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip LED SMD Bridgelux Driver Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chieu-sang-san-bong-5-nguoi-chip-philips-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 5 Người Chip Philips Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 5 Người Chip Philips Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 5 Người Chip Philips Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 5 Người Chip Philips Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chieu-sang-san-bong-7-nguoi-chip-bridgelux-driver-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 7 Người Chip Bridgelux Driver Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 7 Người Chip Bridgelux Driver Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 7 Người Chip Bridgelux Driver Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng 7 Người Chip Bridgelux Driver Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-lap-cot-san-bong-da-mini-chip-cree-nguon-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Lắp Cột Sân Bóng Đá Mini Chip Cree Nguồn Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Lắp Cột Sân Bóng Đá Mini Chip Cree Nguồn Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Lắp Cột Sân Bóng Đá Mini Chip Cree Nguồn Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Lắp Cột Sân Bóng Đá Mini Chip Cree Nguồn Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chieu-sang-san-tap-luyen-bong-da-chip-philips-driver-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Tập Luyện Bóng Đá Chip Philips Driver DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Tập Luyện Bóng Đá Chip Philips Driver DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Tập Luyện Bóng Đá Chip Philips Driver DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Tập Luyện Bóng Đá Chip Philips Driver DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-co-nhan-tao-chip-bridgelux-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Cỏ Nhân Tạo Chip Bridgelux Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Cỏ Nhân Tạo Chip Bridgelux Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Cỏ Nhân Tạo Chip Bridgelux Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Cỏ Nhân Tạo Chip Bridgelux Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-co-tu-nhien-chip-philips-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Cỏ Tự Nhiên Chip Philips Driver Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Cỏ Tự Nhiên Chip Philips Driver Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Cỏ Tự Nhiên Chip Philips Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Cỏ Tự Nhiên Chip Philips Driver Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-khung-hop-tan-nhiet-nhom-chip-bridgelux/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Khung Hộp Tản Nhiệt Nhôm Chip Bridgelux" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Khung Hộp Tản Nhiệt Nhôm Chip Bridgelux</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Khung Hộp Tản Nhiệt Nhôm Chip Bridgelux - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Khung Hộp Tản Nhiệt Nhôm Chip Bridgelux</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-hieu-suat-cao-chip-philips-nguon-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Hiệu Suất Cao Chip Philips Nguồn Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Hiệu Suất Cao Chip Philips Nguồn Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Hiệu Suất Cao Chip Philips Nguồn Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Hiệu Suất Cao Chip Philips Nguồn Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-tiet-kiem-dien-chip-cree-driver-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Tiết Kiệm Điện Chip Cree Driver DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Tiết Kiệm Điện Chip Cree Driver DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Tiết Kiệm Điện Chip Cree Driver DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Tiết Kiệm Điện Chip Cree Driver DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chong-nuoc-ngoai-troi-chip-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Nước Ngoài Trời Chip Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Nước Ngoài Trời Chip Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Nước Ngoài Trời Chip Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Nước Ngoài Trời Chip Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/bao-gia-den-pha-led-module-200w-san-bong-da-chip-bridgelux-nguon-done-2026/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Báo Giá Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE 2026" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Báo Giá Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE 2026</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Báo Giá Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE 2026 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Báo Giá Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE 2026</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/gia-den-led-module-200w-chieu-sang-san-bong-da-chip-philips-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Giá Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Philips Driver Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Giá Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Philips Driver Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Giá Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Philips Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Giá Đèn LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Philips Driver Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-mini-gia-tot-chip-cree-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Mini Giá Tốt Chip Cree Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Mini Giá Tốt Chip Cree Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Mini Giá Tốt Chip Cree Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Mini Giá Tốt Chip Cree Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chinh-hang-chip-philips-driver-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chính Hãng Chip Philips Driver Inventronics" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chính Hãng Chip Philips Driver Inventronics</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chính Hãng Chip Philips Driver Inventronics - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chính Hãng Chip Philips Driver Inventronics</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-lap-rap-theo-yeu-cau-chip-bridgelux/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Lắp Ráp Theo Yêu Cầu Chip Bridgelux" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Lắp Ráp Theo Yêu Cầu Chip Bridgelux</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Lắp Ráp Theo Yêu Cầu Chip Bridgelux - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Lắp Ráp Theo Yêu Cầu Chip Bridgelux</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-san-xuat-tai-viet-nam-chip-philips-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Sản Xuất Tại Việt Nam Chip Philips Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Sản Xuất Tại Việt Nam Chip Philips Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Sản Xuất Tại Việt Nam Chip Philips Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Sản Xuất Tại Việt Nam Chip Philips Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-bao-hanh-chip-bridgelux-driver-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Bảo Hành Chip Bridgelux Driver Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Bảo Hành Chip Bridgelux Driver Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Bảo Hành Chip Bridgelux Driver Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Bảo Hành Chip Bridgelux Driver Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-thay-the-den-metal-halide-chip-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thay Thế Đèn Metal Halide Chip Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thay Thế Đèn Metal Halide Chip Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thay Thế Đèn Metal Halide Chip Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thay Thế Đèn Metal Halide Chip Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-nang-cap-he-thong-chieu-sang-chip-cree/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Nâng Cấp Hệ Thống Chiếu Sáng Chip Cree" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Nâng Cấp Hệ Thống Chiếu Sáng Chip Cree</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Nâng Cấp Hệ Thống Chiếu Sáng Chip Cree - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Nâng Cấp Hệ Thống Chiếu Sáng Chip Cree</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chong-choi-han-che-loa-mat-chip-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Hạn Chế Lóa Mắt Chip Philips" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Hạn Chế Lóa Mắt Chip Philips</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Hạn Chế Lóa Mắt Chip Philips - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chống Chói Hạn Chế Lóa Mắt Chip Philips</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-philips-nguon-done-ben-bi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Bền Bỉ" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Bền Bỉ</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-smd-module-philips/den-pha-smd-module-philips-200w/den-pha-smd-module-philips-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Bền Bỉ - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Bền Bỉ</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-bridgelux-driver-inventronics-cao-cap/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Driver Inventronics Cao Cấp" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Driver Inventronics Cao Cấp</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Driver Inventronics Cao Cấp - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Driver Inventronics Cao Cấp</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-cree-nguon-mean-well-hieu-suat-cao/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Cree Nguồn Mean Well Hiệu Suất Cao" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Cree Nguồn Mean Well Hiệu Suất Cao</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Cree Nguồn Mean Well Hiệu Suất Cao - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Cree Nguồn Mean Well Hiệu Suất Cao</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-philips-driver-philips-xitanium/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Driver Philips Xitanium" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Driver Philips Xitanium</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Driver Philips Xitanium - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Driver Philips Xitanium</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-bridgelux-nguon-done-ip66/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE IP66" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE IP66</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE IP66 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Bridgelux Nguồn DONE IP66</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-led-philips-cri-80-anh-sang-chat-luong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip LED Philips CRI 80 Ánh Sáng Chất Lượng" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip LED Philips CRI 80 Ánh Sáng Chất Lượng</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip LED Philips CRI 80 Ánh Sáng Chất Lượng - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip LED Philips CRI 80 Ánh Sáng Chất Lượng</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-smd-cong-suat-cao-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip SMD Công Suất Cao Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip SMD Công Suất Cao Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip SMD Công Suất Cao Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip SMD Công Suất Cao Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-driver-done-de-bao-tri-thay-the/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver DONE Dễ Bảo Trì Thay Thế" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver DONE Dễ Bảo Trì Thay Thế</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver DONE Dễ Bảo Trì Thay Thế - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver DONE Dễ Bảo Trì Thay Thế</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-driver-mean-well-hoat-dong-on-dinh/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver Mean Well Hoạt Động Ổn Định" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver Mean Well Hoạt Động Ổn Định</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver Mean Well Hoạt Động Ổn Định - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver Mean Well Hoạt Động Ổn Định</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-driver-inventronics-chong-xung-dien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver Inventronics Chống Xung Điện" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver Inventronics Chống Xung Điện</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Driver Inventronics Chống Xung Điện - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Driver Inventronics Chống Xung Điện</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-chip-philips-nguon-done-chieu-sang-dong-deu/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chiếu Sáng Đồng Đều" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chiếu Sáng Đồng Đều</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-cob-module-philips/den-pha-cob-module-philips-200w/den-pha-cob-module-philips-200w-2.png" alt="Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chiếu Sáng Đồng Đều - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Chip Philips Nguồn DONE Chiếu Sáng Đồng Đều</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-lap-cot-cao-chip-bridgelux-driver-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Lắp Cột Cao Chip Bridgelux Driver DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Lắp Cột Cao Chip Bridgelux Driver DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w-ngang/den-pha-module-5050-01-200w-ngang-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Lắp Cột Cao Chip Bridgelux Driver DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Lắp Cột Cao Chip Bridgelux Driver DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-ngoai-troi-chong-bui-chong-nuoc-ip66/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ngoài Trời Chống Bụi Chống Nước IP66" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ngoài Trời Chống Bụi Chống Nước IP66</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-200w/den-pha-module-5050-01-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Ngoài Trời Chống Bụi Chống Nước IP66 - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Ngoài Trời Chống Bụi Chống Nước IP66</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-thay-chip-led-philips-va-nguon-driver/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thay Chip LED Philips Và Nguồn Driver" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thay Chip LED Philips Và Nguồn Driver</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-01/den-pha-module-5050-01-1200w/den-pha-module-5050-01-1200w-1.jpeg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thay Chip LED Philips Và Nguồn Driver - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thay Chip LED Philips Và Nguồn Driver</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/sua-chua-den-pha-led-module-200w-san-bong-da-thay-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Sửa Chữa Đèn Pha LED Module 200W Sân Bóng Đá Thay Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Sửa Chữa Đèn Pha LED Module 200W Sân Bóng Đá Thay Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w-ngang/den-pha-module-5050-02-200w-ngang-1.jpg" alt="Sửa Chữa Đèn Pha LED Module 200W Sân Bóng Đá Thay Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Sửa Chữa Đèn Pha LED Module 200W Sân Bóng Đá Thay Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/thay-driver-den-pha-led-module-200w-san-bong-da-nguon-mean-well/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Thay Driver Đèn Pha LED Module 200W Sân Bóng Đá Nguồn Mean Well" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Driver Đèn Pha LED Module 200W Sân Bóng Đá Nguồn Mean Well</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Thay Driver Đèn Pha LED Module 200W Sân Bóng Đá Nguồn Mean Well - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Driver Đèn Pha LED Module 200W Sân Bóng Đá Nguồn Mean Well</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/thay-chip-led-den-pha-module-200w-san-bong-da-chip-bridgelux-philips-cree/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Thay Chip LED Đèn Pha Module 200W Sân Bóng Đá Chip Bridgelux Philips Cree" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Chip LED Đèn Pha Module 200W Sân Bóng Đá Chip Bridgelux Philips Cree</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-cob/den-pha-module-khung-hop-cob-200/den-pha-module-khung-hop-cob-200-1.jpg" alt="Thay Chip LED Đèn Pha Module 200W Sân Bóng Đá Chip Bridgelux Philips Cree - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Thay Chip LED Đèn Pha Module 200W Sân Bóng Đá Chip Bridgelux Philips Cree</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/tu-van-lap-den-pha-led-module-200w-san-bong-da-toi-uu-do-roi/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Tư Vấn Lắp Đèn Pha LED Module 200W Sân Bóng Đá Tối Ưu Độ Rọi" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Tư Vấn Lắp Đèn Pha LED Module 200W Sân Bóng Đá Tối Ưu Độ Rọi</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-cob/den-pha-module-khung-hop-lien-cob-200w/den-pha-module-khung-hop-lien-cob-200w-1.jpg" alt="Tư Vấn Lắp Đèn Pha LED Module 200W Sân Bóng Đá Tối Ưu Độ Rọi - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Tư Vấn Lắp Đèn Pha LED Module 200W Sân Bóng Đá Tối Ưu Độ Rọi</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-san-bong-da-thanh-dat-led-chip-philips-nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thành Đạt LED Chip Philips Nguồn DONE" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thành Đạt LED Chip Philips Nguồn DONE</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-khung-hop-lien-smd/den-pha-module-khung-hop-lien-smd-200w/den-pha-module-khung-hop-lien-smd-200w-1.jpg" alt="Đèn Pha LED Module 200W Sân Bóng Đá Thành Đạt LED Chip Philips Nguồn DONE - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Sân Bóng Đá Thành Đạt LED Chip Philips Nguồn DONE</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-chieu-sang-san-bong-da-chip-bridgelux-driver-done-bao-gia/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver DONE Báo Giá" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver DONE Báo Giá</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-the-thao/den-pha-module-the-thao-200w/den-pha-the-thao-200w-1.jpg" alt="Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver DONE Báo Giá - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn Pha LED Module 200W Chiếu Sáng Sân Bóng Đá Chip Bridgelux Driver DONE Báo Giá</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.535.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
-  </a></div>
+  </a></div><button class="load-more" data-load-more="categoryGrid" type="button">Xem thêm sản phẩm</button>
+  
 </div>
 
   <footer class="site-footer" style="background:#0f172a; color:#cbd5e1; padding:40px 20px 30px; font-size:14px; margin-top:40px;">
@@ -644,6 +573,7 @@
         <p style="margin-bottom:6px;">Tư vấn kỹ thuật 24/7</p>
       </div>
     </div>
+    <script src="/assets/site.js?v=v2-2026-12-15-v3" defer></script>
     <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; text-align:center;">
       <p>© 2026 Thanh Dat LED. All rights reserved.</p>
     </div>

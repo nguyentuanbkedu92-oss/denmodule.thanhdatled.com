@@ -15,81 +15,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://denmodule.thanhdatled.com/"},{"@type":"ListItem","position":2,"name":"Đèn Pha Module Chiếu Sáng Khuôn Viên","item":"https://denmodule.thanhdatled.com/danh-muc/den-pha-module-chieu-sang-khuon-vien/"}]}
 </script>
-<style>
-  :root { --brand-red:#d32f2f; --brand-blue:#0068ff; --text-dark:#222; --border:#e2e8f0; --radius:12px; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { overflow-x:hidden; max-width:100%; }
-  img { max-width:100%; }
-  body { font-family:'Segoe UI',Arial,sans-serif; color:var(--text-dark); background:#f4f6f9; line-height:1.6; padding-bottom:70px; }
-  a { text-decoration:none; color:var(--brand-blue); }
-  h1,h2,h3 { line-height:1.35; }
-
-  .site-header { position:sticky; top:0; z-index:1000; background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-  .site-header .logo { display:flex; align-items:center; gap:10px; flex-shrink:1; min-width:0; overflow:hidden; }
-  .site-header .logo img { height:44px; width:auto; object-fit:contain; flex-shrink:0; }
-  .site-header .logo .brand-name { font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .site-header nav.desktop-nav { display:flex; gap:6px; font-weight:600; font-size:14.5px; align-items:center; flex-wrap:nowrap; white-space:nowrap; }
-  .site-header nav a { padding:8px 12px; border-radius:6px; color:#222; }
-  .site-header nav a:hover { background:#f4f6f9; }
-  .site-header .contact { display:flex; gap:12px; align-items:center; flex-shrink:0; }
-  .site-header .contact a { padding:8px 16px; border-radius:8px; font-weight:700; font-size:14px; display:flex; align-items:center; gap:6px; color:#fff; white-space:nowrap; }
-  .site-header .contact .hotline { background:var(--brand-red); }
-  .site-header .contact .zalo { background:var(--brand-blue); }
-
-  /* DROPDOWN "DANH MỤC SẢN PHẨM" TRÊN DESKTOP */
-  .nav-dropdown { position:relative; }
-  .nav-dropdown-trigger { cursor:pointer; padding:8px 12px; border-radius:6px; color:#222; font-weight:600; font-size:14.5px; display:inline-flex; align-items:center; gap:4px; }
-  .nav-dropdown-trigger:hover { background:#f4f6f9; }
-  .nav-dropdown-panel { display:none; flex-direction:column; position:absolute; top:100%; left:0; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:8px; min-width:230px; max-height:70vh; overflow-y:auto; z-index:1001; }
-  .nav-dropdown-panel a { padding:9px 12px; border-radius:6px; font-size:14px; font-weight:600; color:#222; white-space:normal; }
-  .nav-dropdown-panel a:hover { background:#f4f6f9; }
-  .nav-dropdown:hover .nav-dropdown-panel,
-  .nav-dropdown:focus-within .nav-dropdown-panel { display:flex; }
-
-  /* CHATBOT NỔI GÓC PHẢI */
-  .floating-chatbot-btn { position:fixed; bottom:24px; right:24px; z-index:9998; background:linear-gradient(135deg,#0b1f3a,#1a5fa8); color:#fff; display:flex; align-items:center; gap:10px; padding:10px 18px 10px 10px; border-radius:50px; box-shadow:0 4px 20px rgba(0,0,0,0.25); text-decoration:none; font-weight:600; font-size:14px; border:1px solid rgba(255,204,0,0.4); }
-  .floating-chatbot-icon { width:36px; height:36px; background:#ffcc00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; color:#0b1f3a; }
-
-  /* THANH DI ĐỘNG DƯỚI CÙNG */
-  .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); z-index:9999; padding:8px 10px; justify-content:space-around; align-items:center; box-shadow:0 -4px 12px rgba(0,0,0,0.1); }
-  .mobile-cta-bar a { flex:1; min-width:0; text-align:center; padding:10px 4px; border-radius:8px; font-weight:700; font-size:13.5px; color:#fff; margin:0 3px; display:flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .mobile-cta-bar .m-zalo { background:#0068ff; }
-  .mobile-cta-bar .m-call { background:#d32f2f; }
-  .mobile-cta-bar .m-chat { background:#0b1f3a; color:#ffcc00; border:1px solid rgba(255,204,0,0.4); }
-
-  .menu-toggle { display:none; background:none; border:none; font-size:24px; line-height:1; cursor:pointer; color:#222; padding:4px 8px; }
-  .mobile-nav { display:none; flex-direction:column; background:#fff; border-bottom:1px solid var(--border); position:sticky; top:70px; z-index:999; }
-  .mobile-nav.open { display:flex; }
-  .mobile-nav a { padding:14px 20px; border-bottom:1px solid #f0f0f0; color:#222; font-weight:600; font-size:15px; }
-
-  @media (max-width:768px) {
-    .site-header nav.desktop-nav { display:none; }
-    .site-header .contact { display:none !important; }
-    .floating-chatbot-btn { display:none !important; }
-    .mobile-cta-bar { display:flex !important; }
-    .menu-toggle { display:block; }
-    .container { padding:16px 14px !important; }
-
-    /* FIX: footer không ép cột tối thiểu 250px làm tràn ngang trên điện thoại nhỏ */
-    .site-footer > div { grid-template-columns: 1fr !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-nav { display:none !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-cta-bar { display:none !important; }
-    .floating-chatbot-btn { display:flex !important; }
-  }
-
-  .breadcrumb { max-width:1200px; margin:16px auto 0; padding:0 20px; font-size:13.5px; color:#666; }
-  .breadcrumb a { color:#666; }
-  .container { max-width:1200px; margin:0 auto; padding:24px 20px; }
-
-  /* ICON MẠNG XÃ HỘI Ở FOOTER */
-  .footer-social { display:flex; gap:10px; margin-top:14px; }
-  .footer-social a { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
-  .footer-social a:hover { background:rgba(255,255,255,0.18); }
-  </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://img.thanhdatshop.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=v2-2026-12-15-v3">
 </head>
 <body>
 
@@ -124,96 +50,99 @@
   </nav>
 <div class="breadcrumb"><a href="https://denmodule.thanhdatled.com/">Trang chủ</a> &raquo; Đèn Pha Module Chiếu Sáng Khuôn Viên</div>
 <div class="container">
-  <h1 style="margin-bottom:20px; font-size:22px;">Đèn Pha Module Chiếu Sáng Khuôn Viên</h1>
-  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;">
+  <h1 style="margin-bottom:10px; font-size:26px;">Đèn Pha Module Chiếu Sáng Khuôn Viên</h1>
+  <p style="color:#475569;max-width:820px">Giải pháp chiếu sáng khuôn viên tiêu chuẩn.</p>
+  <div class="category-tools"><input id="categorySearch" type="search" placeholder="Tìm theo tên, công suất, SKU..." aria-label="Tìm sản phẩm trong danh mục"></div>
+  <p style="color:#64748b;margin-bottom:14px">11 sản phẩm</p><div id="categoryGrid" class="card-grid" data-card-grid="24" data-search="categorySearch">
   <a class="product-card" href="/san-pham/den-pha-led-module-50w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-50w/den-pha-module-5050-02-50w-1.jpg" alt="Đèn pha led module 50w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 50w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-50w/den-pha-module-5050-02-50w-1.jpg" alt="Đèn pha led module 50w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50W</span><span>TDLF-MKH50-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 50w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">810.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-100w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-100w/den-pha-module-5050-02-100w-1.jpg" alt="Đèn pha led module 100w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 100w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-100w/den-pha-module-5050-02-100w-1.jpg" alt="Đèn pha led module 100w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>100W</span><span>TDLF-MKH100-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 100w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.020.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-150w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-150w/den-pha-module-5050-02-150w-1.jpeg" alt="Đèn pha led module 150w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 150w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-150w/den-pha-module-5050-02-150w-1.jpeg" alt="Đèn pha led module 150w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDLF-MKH150-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 150w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.230.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-200w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha led module 200w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 200w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-200w/den-pha-module-5050-02-200w-1.jpg" alt="Đèn pha led module 200w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDLF-MKH200-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 200w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.440.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-250w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-300w/den-pha-module-5050-02-300w-1.jpeg" alt="Đèn pha led module 250w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 250w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-300w/den-pha-module-5050-02-300w-1.jpeg" alt="Đèn pha led module 250w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>250W</span><span>TDLF-MKH250-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 250w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.650.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-300w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-400w/den-pha-module-5050-02-400w-1.jpeg" alt="Đèn pha led module 300w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 300w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-400w/den-pha-module-5050-02-400w-1.jpeg" alt="Đèn pha led module 300w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>300W</span><span>TDLF-MKH300-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 300w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.860.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-400w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-500w/den-pha-module-5050-02-500w-1.jpeg" alt="Đèn pha led module 400w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 400w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-500w/den-pha-module-5050-02-500w-1.jpeg" alt="Đèn pha led module 400w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>400W</span><span>TDLF-MKH400-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 400w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.280.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-500w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-600w/den-pha-module-5050-02-600w-1.jpeg" alt="Đèn pha led module 500w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 500w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-600w/den-pha-module-5050-02-600w-1.jpeg" alt="Đèn pha led module 500w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>500W</span><span>TDLF-MKH500-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 500w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">2.700.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-600w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-800w/den-pha-module-5050-02-800w-1.jpeg" alt="Đèn pha led module 600w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 600w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-800w/den-pha-module-5050-02-800w-1.jpeg" alt="Đèn pha led module 600w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>600W</span><span>TDLF-MKH600-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 600w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.120.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-800w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-1000w/den-pha-module-5050-02-1000w-1.jpeg" alt="Đèn pha led module 800w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 800w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-1000w/den-pha-module-5050-02-1000w-1.jpeg" alt="Đèn pha led module 800w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>800W</span><span>TDLF-MKH800-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 800w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">3.960.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/den-pha-led-module-1000w-khuon-vien/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-1200w/den-pha-module-5050-02-1200w-1.png" alt="Đèn pha led module 1000w khuôn viên" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 1000w khuôn viên</h3>
+    <img src="https://img.thanhdatshop.com/den-pha-led/den-pha-module-5050-02/den-pha-module-5050-02-1200w/den-pha-module-5050-02-1200w-1.png" alt="Đèn pha led module 1000w khuôn viên - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>1000W</span><span>TDLF-MKH1000-KV</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Đèn pha led module 1000w khuôn viên</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">4.800.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
-  </a></div>
+  </a></div><button class="load-more" data-load-more="categoryGrid" type="button">Xem thêm sản phẩm</button>
+  
 </div>
 
   <footer class="site-footer" style="background:#0f172a; color:#cbd5e1; padding:40px 20px 30px; font-size:14px; margin-top:40px;">
@@ -236,6 +165,7 @@
         <p style="margin-bottom:6px;">Tư vấn kỹ thuật 24/7</p>
       </div>
     </div>
+    <script src="/assets/site.js?v=v2-2026-12-15-v3" defer></script>
     <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; text-align:center;">
       <p>© 2026 Thanh Dat LED. All rights reserved.</p>
     </div>
