@@ -1,1 +1,5 @@
-robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://denmodule.thanhdatled.com/sitemap.xml
