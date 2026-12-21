@@ -1,4 +1,1 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://denmodule.thanhdatled.com/sitemap.xml
+robots.txt
