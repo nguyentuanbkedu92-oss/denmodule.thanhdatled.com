@@ -165,3 +165,16 @@ figure img{object-fit:contain}
 .mau2112-float,.mau2112-cats{display:none!important}
 @media(max-width:768px){.tdl-cards,.ap-grid,.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}.tdl-prod{grid-template-columns:1fr}}
 /* tdl-v3-patch:end */
+/* card mobile gon 25/12/2026: anh co dinh chieu cao, khong keo card */
+.tdl-card img,.product-card img,.article-card img,.card img,.rel-card img,.mau2222-card img,.mau2112-card img,.related-products img,.card-grid img,.ap-grid img{width:100%!important;height:170px!important;object-fit:contain!important;background:#fff!important;display:block}
+.tdl-card,.product-card,.article-card,.card,.rel-card,.mau2222-card,.mau2112-card{padding:12px!important;min-width:0}
+.tdl-card h3,.product-card h3,.article-card h3,.card h3,.rel-card h3,.mau2222-card h3,.mau2112-card h3,.rp-name{font-size:16px!important;line-height:1.4!important;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.price,.rp-price,.tdl-card .p,.mau2222-cardprice,.mau2112-card-price,.mau2222-price,.ap-price,.product-card .price,.card .price{font-size:18px!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+.sku,.code,.product-code,.mau2222-sku,.tdl-card .sku{font-size:13px!important}
+@media(max-width:768px){
+.tdl-card img,.product-card img,.article-card img,.card img,.rel-card img,.mau2222-card img,.mau2112-card img,.related-products img,.card-grid img,.ap-grid img{height:128px!important}
+.tdl-card,.product-card,.article-card,.card,.rel-card,.mau2222-card,.mau2112-card{padding:10px!important}
+.tdl-card h3,.product-card h3,.article-card h3,.card h3,.rel-card h3,.mau2222-card h3,.mau2112-card h3,.rp-name{font-size:15px!important}
+.price,.rp-price,.tdl-card .p,.mau2222-cardprice,.mau2112-card-price,.mau2222-price,.ap-price,.product-card .price,.card .price{font-size:16px!important}
+.grid,.card-grid,.related-products,.tdl-cards,.category-grid,.ap-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+}
