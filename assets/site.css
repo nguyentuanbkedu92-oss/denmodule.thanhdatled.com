@@ -178,3 +178,6 @@ figure img{object-fit:contain}
 .price,.rp-price,.tdl-card .p,.mau2222-cardprice,.mau2112-card-price,.mau2222-price,.ap-price,.product-card .price,.card .price{font-size:16px!important}
 .grid,.card-grid,.related-products,.tdl-cards,.category-grid,.ap-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
 }
+.tdl-card div>a,.tdl-card>a,.product-card div>a,.article-card div>a{display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:16px!important;line-height:1.4!important}
+@media(max-width:768px){.tdl-card div>a,.tdl-card>a,.product-card div>a,.article-card div>a{font-size:15px!important}}
+@media(max-width:768px){.card-badges{display:none!important}.product-card h3,.article-card h3{min-height:0!important;margin-bottom:6px!important}}
